@@ -1,0 +1,642 @@
+[
+  {
+    "file": "src/services/accountDeletionService.ts",
+    "methodName": "createAccountDeletionJob",
+    "httpMethod": "POST",
+    "route": "/v1/account/delete",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/accountDeletionService.ts",
+    "methodName": "getAccountDeletionJobStatus",
+    "httpMethod": "GET",
+    "route": "/v1/account/delete/status/:jobId",
+    "status": "backend_dependency",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/addMoreService.ts",
+    "methodName": "createAddMore",
+    "httpMethod": "POST",
+    "route": "/v1/notes/:id/add-more",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/addMoreService.ts",
+    "methodName": "listAddMores",
+    "httpMethod": "GET",
+    "route": "/v1/add-mores",
+    "status": "backend_dependency",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "signInWithApple",
+    "httpMethod": "POST",
+    "route": "/v1/auth/apple",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "refreshToken",
+    "httpMethod": "POST",
+    "route": "/v1/auth/refresh",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "signOut",
+    "httpMethod": "POST",
+    "route": "/v1/auth/logout",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "getComplianceState",
+    "httpMethod": "GET",
+    "route": "/v1/auth/eligibility",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "setComplianceState",
+    "httpMethod": "POST",
+    "route": "/v1/auth/eligibility",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "declineEligibility",
+    "httpMethod": "POST",
+    "route": "/v1/auth/eligibility/decline",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "getBoxes",
+    "httpMethod": "GET",
+    "route": "/v1/boxes",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "createBox",
+    "httpMethod": "POST",
+    "route": "/v1/boxes",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "updateBox",
+    "httpMethod": "PATCH",
+    "route": "/v1/boxes/:id",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "deleteBox",
+    "httpMethod": "DELETE",
+    "route": "/v1/boxes/:id",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "getCategories",
+    "httpMethod": "GET",
+    "route": "/v1/areas",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "createCategory",
+    "httpMethod": "POST",
+    "route": "/v1/areas",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "updateCategory",
+    "httpMethod": "PATCH",
+    "route": "/v1/areas/:id",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "deleteCategory",
+    "httpMethod": "DELETE",
+    "route": "/v1/areas/:id",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "getPeople",
+    "httpMethod": "GET",
+    "route": "/v1/people",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "createPerson",
+    "httpMethod": "POST",
+    "route": "/v1/people",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "updatePerson",
+    "httpMethod": "PATCH",
+    "route": "/v1/people/:id",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "deletePerson",
+    "httpMethod": "DELETE",
+    "route": "/v1/people/:id",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "getNotes",
+    "httpMethod": "GET",
+    "route": "/v1/notes",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "getNote",
+    "httpMethod": "GET",
+    "route": "/v1/notes/:id",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "createNote",
+    "httpMethod": "POST",
+    "route": "/v1/notes",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "updateNote",
+    "httpMethod": "PATCH",
+    "route": "/v1/notes/:id",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "deleteNote",
+    "httpMethod": "DELETE",
+    "route": "/v1/notes/:id",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "createAddMore",
+    "httpMethod": "POST",
+    "route": "/v1/notes/:id/add-more",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "listAddMores",
+    "httpMethod": "GET",
+    "route": "/v1/add-mores",
+    "status": "backend_dependency",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "requestUploadUrl",
+    "httpMethod": "POST",
+    "route": "/v1/receipts/upload-url",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "confirmReceipt",
+    "httpMethod": "POST",
+    "route": "/v1/receipts/confirm",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "listReceipts",
+    "httpMethod": "GET",
+    "route": "/v1/receipts",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "deleteReceipt",
+    "httpMethod": "DELETE",
+    "route": "/v1/receipts/:id",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "extractText",
+    "httpMethod": "POST",
+    "route": "/v1/receipts/:id/extract-text",
+    "status": "backend_dependency",
+    "notes": "Direct backend request (OCR)"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "generateAIResponse",
+    "httpMethod": "POST",
+    "route": "/v1/notes/:id/perspectives",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "getRegenUsage",
+    "httpMethod": "GET",
+    "route": "/v1/patterns",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "search",
+    "httpMethod": "GET",
+    "route": "/v1/search",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "searchPeople",
+    "httpMethod": "GET",
+    "route": "/v1/search/people",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "getPatterns",
+    "httpMethod": "GET",
+    "route": "/v1/patterns",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "createExportJob",
+    "httpMethod": "POST",
+    "route": "/v1/privacy/export",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "createAccountDeletionJob",
+    "httpMethod": "POST",
+    "route": "/v1/account/delete",
+    "status": "implemented_backend_route",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "getAccountDeletionJobStatus",
+    "httpMethod": "GET",
+    "route": "/v1/account/delete/status/:jobId",
+    "status": "backend_dependency",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "getEntitlement",
+    "httpMethod": "GET",
+    "route": "/v1/entitlements/me",
+    "status": "backend_dependency",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/apiAdapter.ts",
+    "methodName": "verifyStoreKitReceipt",
+    "httpMethod": "POST",
+    "route": "/v1/billing/storekit/verify",
+    "status": "backend_dependency",
+    "notes": "Direct backend request"
+  },
+  {
+    "file": "src/services/boxService.ts",
+    "methodName": "getBoxes",
+    "httpMethod": "GET",
+    "route": "/v1/boxes",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/boxService.ts",
+    "methodName": "createBox",
+    "httpMethod": "POST",
+    "route": "/v1/boxes",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/boxService.ts",
+    "methodName": "updateBox",
+    "httpMethod": "PATCH",
+    "route": "/v1/boxes/:id",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/boxService.ts",
+    "methodName": "archiveBox",
+    "httpMethod": "PATCH",
+    "route": "/v1/boxes/:id",
+    "status": "implemented_backend_route",
+    "notes": "Wraps updateBox to archive a box"
+  },
+  {
+    "file": "src/services/boxService.ts",
+    "methodName": "deleteBox",
+    "httpMethod": "DELETE",
+    "route": "/v1/boxes/:id",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/categoryService.ts",
+    "methodName": "listCategories",
+    "httpMethod": "GET",
+    "route": "/v1/areas",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/categoryService.ts",
+    "methodName": "createCategory",
+    "httpMethod": "POST",
+    "route": "/v1/areas",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/categoryService.ts",
+    "methodName": "updateCategory",
+    "httpMethod": "PATCH",
+    "route": "/v1/areas/:id",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/categoryService.ts",
+    "methodName": "deleteCategory",
+    "httpMethod": "DELETE",
+    "route": "/v1/areas/:id",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/complianceService.ts",
+    "methodName": "getComplianceState",
+    "httpMethod": "GET",
+    "route": "/v1/auth/eligibility",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/complianceService.ts",
+    "methodName": "setAdultEligibilityConfirmed",
+    "httpMethod": "POST",
+    "route": "/v1/auth/eligibility",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/complianceService.ts",
+    "methodName": "declineEligibility",
+    "httpMethod": "POST",
+    "route": "/v1/auth/eligibility/decline",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/entitlementService.ts",
+    "methodName": "getEntitlement",
+    "httpMethod": "GET",
+    "route": "/v1/entitlements/me",
+    "status": "backend_dependency",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/entitlementService.ts",
+    "methodName": "verifyStoreKitReceipt",
+    "httpMethod": "POST",
+    "route": "/v1/billing/storekit/verify",
+    "status": "backend_dependency",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/noteService.ts",
+    "methodName": "getNotes",
+    "httpMethod": "GET",
+    "route": "/v1/notes",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/noteService.ts",
+    "methodName": "createNote",
+    "httpMethod": "POST",
+    "route": "/v1/notes",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/noteService.ts",
+    "methodName": "updateNote",
+    "httpMethod": "PATCH",
+    "route": "/v1/notes/:id",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/noteService.ts",
+    "methodName": "deleteNote",
+    "httpMethod": "DELETE",
+    "route": "/v1/notes/:id",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/noteService.ts",
+    "methodName": "generateAI",
+    "httpMethod": "POST",
+    "route": "/v1/notes/:id/perspectives",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/peopleService.ts",
+    "methodName": "getPeople",
+    "httpMethod": "GET",
+    "route": "/v1/people",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/peopleService.ts",
+    "methodName": "createPerson",
+    "httpMethod": "POST",
+    "route": "/v1/people",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/peopleService.ts",
+    "methodName": "updatePerson",
+    "httpMethod": "PATCH",
+    "route": "/v1/people/:id",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/peopleService.ts",
+    "methodName": "deletePerson",
+    "httpMethod": "DELETE",
+    "route": "/v1/people/:id",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/receiptService.ts",
+    "methodName": "requestUploadUrl",
+    "httpMethod": "POST",
+    "route": "/v1/receipts/upload-url",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/receiptService.ts",
+    "methodName": "uploadToSignedUrl",
+    "httpMethod": "NONE",
+    "route": "NONE",
+    "status": "implemented_backend_route",
+    "notes": "Uploads to a signed cloud storage URL"
+  },
+  {
+    "file": "src/services/receiptService.ts",
+    "methodName": "confirmReceipt",
+    "httpMethod": "POST",
+    "route": "/v1/receipts/confirm",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/receiptService.ts",
+    "methodName": "listReceipts",
+    "httpMethod": "GET",
+    "route": "/v1/receipts",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/receiptService.ts",
+    "methodName": "deleteReceipt",
+    "httpMethod": "DELETE",
+    "route": "/v1/receipts/:id",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/receiptService.ts",
+    "methodName": "extractText",
+    "httpMethod": "POST",
+    "route": "/v1/receipts/:id/extract-text",
+    "status": "backend_dependency",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/searchService.ts",
+    "methodName": "search",
+    "httpMethod": "GET",
+    "route": "/v1/search",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/searchService.ts",
+    "methodName": "searchPeople",
+    "httpMethod": "GET",
+    "route": "/v1/search/people",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/sessionService.ts",
+    "methodName": "signInWithApple",
+    "httpMethod": "POST",
+    "route": "/v1/auth/apple",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/sessionService.ts",
+    "methodName": "refreshToken",
+    "httpMethod": "POST",
+    "route": "/v1/auth/refresh",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/sessionService.ts",
+    "methodName": "signOut",
+    "httpMethod": "POST",
+    "route": "/v1/auth/logout",
+    "status": "implemented_backend_route",
+    "notes": "Delegates to apiAdapter"
+  },
+  {
+    "file": "src/services/storeKitService.ts",
+    "methodName": "purchasePlusAndGetReceipt",
+    "httpMethod": "NONE",
+    "route": "NONE",
+    "status": "prototype_only",
+    "notes": "Throws an error to serve as a web seam for StoreKit"
+  },
+  {
+    "file": "src/services/storeKitService.ts",
+    "methodName": "restorePurchasesAndGetReceipt",
+    "httpMethod": "NONE",
+    "route": "NONE",
+    "status": "prototype_only",
+    "notes": "Throws an error to serve as a web seam for StoreKit"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "NoteBox",
+  "description": "A private system for emotional continuity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

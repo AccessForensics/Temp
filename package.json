@@ -1,0 +1,44 @@
+{
+  "name": "notebox-web-prototype",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "clean": "rimraf dist temp_*",
+    "lint": "tsc --noEmit",
+    "test:architecture": "node scripts/run-tests.js",
+    "test:entitlements": "node scripts/run-entitlement-tests.js",
+    "test:bootstrap": "node scripts/run-bootstrap-tests.js",
+    "test:entitlement-access": "node scripts/run-entitlement-access-tests.js",
+    "test": "npm run test:architecture && npm run test:entitlements && npm run test:bootstrap && npm run test:entitlement-access",
+    "build": "vite build",
+    "build:prototype": "cross-env VITE_NOTEBOX_APP_ENV=prototype VITE_NOTEBOX_PROTOTYPE_MODE=true VITE_NOTEBOX_API_BASE_URL=http://127.0.0.1:43110 vite build",
+    "build:production": "cross-env VITE_NOTEBOX_APP_ENV=production VITE_NOTEBOX_PROTOTYPE_MODE=false VITE_NOTEBOX_API_BASE_URL=http://127.0.0.1:43111 vite build",
+    "install:browsers": "playwright install chromium",
+    "smoke:prototype": "node scripts/smoke-test.js prototype",
+    "smoke:production": "node scripts/smoke-test.js production",
+    "smoke": "npm run install:browsers && npm run smoke:prototype && npm run smoke:production"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.14",
+    "@vitejs/plugin-react": "^5.0.4",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^6.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "autoprefixer": "^10.4.21",
+    "cross-env": "^7.0.3",
+    "esbuild": "^0.25.0",
+    "playwright": "^1.55.0",
+    "rimraf": "^6.0.0",
+    "tailwindcss": "^4.1.14",
+    "typescript": "~5.8.2"
+  }
+}

@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Dancing+Script:wght@600;700&family=Great+Vibes&family=Josefin+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@400;600;700&family=Space+Mono:wght@400;700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --nb-warm-ivory: #F6F2EF;
+  --nb-soft-cream: #FBF8F5;
+  --nb-cream-glass: rgba(251, 248, 245, 0.72);
+  --nb-charcoal: #2E2A28;
+  --nb-deep-charcoal: #1F2426;
+  --nb-warm-taupe: #6F6763;
+  --nb-taupe-line: #D8CEC7;
+  --nb-muted-sage: #C7D4C5;
+  --nb-muted-blush: #E9C8C2;
+  --nb-rose-gold-dark: #B76E79;
+  --nb-rose-gold-mid: #D98D78;
+  --nb-rose-gold-light: #E8B4B8;
+  --nb-white-glass-edge: rgba(255, 255, 255, 0.78);
+
+  --nb-background: var(--nb-warm-ivory);
+  --nb-surface: var(--nb-soft-cream);
+  --nb-primary: var(--nb-rose-gold-mid);
+  --nb-text-primary: var(--nb-charcoal);
+  --nb-secondary: var(--nb-warm-taupe);
+  --nb-rose-gold: var(--nb-rose-gold-mid);
+
+  --nb-background-92: rgba(246, 242, 239, 0.92);
+  --nb-background-72: rgba(246, 242, 239, 0.72);
+  --nb-surface-90: rgba(251, 248, 245, 0.90);
+  --nb-surface-72: rgba(251, 248, 245, 0.72);
+  --nb-surface-48: rgba(251, 248, 245, 0.48);
+  --nb-primary-92: rgba(217, 141, 120, 0.92);
+  --nb-primary-16: rgba(217, 141, 120, 0.16);
+  --nb-secondary-18: rgba(111, 103, 99, 0.18);
+  --nb-secondary-32: rgba(111, 103, 99, 0.32);
+  --nb-text-muted: rgba(46, 42, 40, 0.70);
+  --nb-text-faint: rgba(46, 42, 40, 0.48);
+  --nb-glass-edge: rgba(255, 255, 255, 0.78);
+
+  --nb-font-family: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --nb-radius-card: 28px;
+  --nb-radius-panel: 32px;
+  --nb-radius-well: 38px;
+  --nb-radius-search: 30px;
+  --nb-radius-chip: 23.08px;
+  --nb-radius-pill: 999px;
+
+  --nb-gap-major: 20px;
+  --nb-gap-compact: 10px;
+
+  --nb-card-padding: 20px;
+  --nb-card-gap: 20px;
+  --nb-card-height-standard: 85px;
+  --nb-card-height-compact: 64px;
+
+  --nb-button-height: 60px;
+  --nb-button-radius: 28px;
+  --nb-button-padding-x: 24px;
+  --nb-button-padding-y: 18px;
+
+  --nb-search-height: 58px;
+  --nb-search-radius: 30px;
+  --nb-search-padding-x: 20px;
+  --nb-search-padding-y: 17px;
+
+  --nb-icon-size: 24px;
+  --nb-dialog-icon-size: 40px;
+  --nb-header-icon-size: 70px;
+  --nb-dock-icon-box: 60px;
+
+  --nb-shadow-soft: 0 4px 14px rgba(44, 44, 42, 0.05), 0 1px 2px rgba(44, 44, 42, 0.02), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  --nb-shadow-card: 0 10px 28px rgba(44, 44, 42, 0.07), 0 2px 8px rgba(44, 44, 42, 0.03), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  --nb-shadow-lifted: 0 20px 48px rgba(44, 44, 42, 0.12), 0 4px 12px rgba(44, 44, 42, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --nb-shadow-search: inset 0 2px 4px rgba(44, 44, 42, 0.04), 0 1px 0 rgba(255, 255, 255, 0.7);
+  --nb-blur-glass: blur(10px);
+  --nb-blur-dialog: blur(16px);
+  --nb-blur-button: blur(6px);
+}
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-syne: "Plus Jakarta Sans", sans-serif;
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-josefin: "Josefin Sans", sans-serif;
+  --font-libre: "Libre Baskerville", serif;
+  --font-pt-sans: "Plus Jakarta Sans", sans-serif;
+  --color-warm-ivory: var(--nb-warm-ivory);
+  --color-soft-cream: var(--nb-soft-cream);
+  --color-charcoal: var(--nb-charcoal);
+  --color-warm-taupe: var(--nb-warm-taupe);
+  --color-muted-sage: var(--nb-muted-sage);
+  --color-muted-blush: var(--nb-muted-blush);
+  --color-rose-gold: var(--nb-rose-gold);
+}
+
+body {
+  background-color: var(--nb-background);
+  background-image: 
+    linear-gradient(135deg, #F9F7F4 0%, #DCD7D0 100%);
+  color: var(--nb-text-primary);
+  font-family: var(--nb-font-family);
+}
+
+/* Custom micro-animations for high-fidelity transitions */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom scrollbar for clean, non-clunky UI inside containers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@utility bg-dynamic-pink {
+  background: linear-gradient(135deg, #D8A29A 0%, #C5857C 50%, #A66056 100%);
+}
+@utility bg-dynamic-pink-glass {
+  background: linear-gradient(135deg, rgba(216, 162, 154, 0.45) 0%, rgba(197, 133, 124, 0.55) 50%, rgba(166, 96, 86, 0.65) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+@utility bg-light-glass {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.55) 0%, rgba(248, 245, 241, 0.65) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+@utility bg-taupe-glass {
+  background: linear-gradient(135deg, rgba(212, 196, 177, 0.5) 0%, rgba(184, 168, 149, 0.6) 50%, rgba(163, 146, 127, 0.7) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+@utility text-dynamic-pink {
+  color: #C5857C;
+}
+@utility border-dynamic-pink {
+  border-color: #C5857C;
+}
+@utility shadow-primary-btn {
+  box-shadow: 0 10px 24px rgba(166, 96, 86, 0.22), inset 0 2px 4px rgba(255, 255, 255, 0.45);
+}
+@utility shadow-primary-btn-compact {
+  box-shadow: 0 6px 14px rgba(166, 96, 86, 0.15), inset 0 1.5px 3px rgba(255, 255, 255, 0.45);
+}
+
